@@ -1,0 +1,5 @@
+[Unit]
+Description="build tauri-runner image"
+
+[Service]
+ExecStart=/home/user/src/tauri-runner/build.sh -p

@@ -1,0 +1,9 @@
+[Unit]
+Description="build tauri-runner image daily at 12:05am"
+
+[Timer]
+OnCalendar=*-*-* 00:05:00
+Unit=tauri-runner-image.service
+
+[Install]
+WantedBy=timers.target
